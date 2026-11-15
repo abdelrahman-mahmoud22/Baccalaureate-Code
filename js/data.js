@@ -47,7 +47,7 @@ window.BACCALAUREATE_FILES = [
     unit: "حل الكويزات",
     type: "quizzes",
     // ⚠️ الرابط ده نفس رابط "تسميعات أولى ثانوي" - راجعه وحط رابط فولدر الكويزات الصح
-    url: "https://drive.google.com/drive/folders/19IPd3RdY3TECXcC-RpS4Xg_IvYQjfmN5?usp=drive_link"
+    url: "https://drive.google.com/drive/folders/1ekzVfd070l92cZ7owEVmpl2TbpFvQc2X?usp=drive_link"
   },
   {
     id: 5,
@@ -72,6 +72,6 @@ window.BACCALAUREATE_FILES = [
     unit: "حل الامتحانات",
     type: "exam",
     // ⚠️ الرابط ده نفس رابط "حل بنك الأسئلة" - راجعه وحط رابط فولدر الامتحانات الصح
-    url: "https://drive.google.com/drive/folders/1NSzm7eo79a7xiNCQeabAViGGIJ3Xo2rM?usp=drive_link"
+    url: "https://drive.google.com/drive/folders/1grCBiNa14EySweOCQk9qWaE6hOJX0GAE?usp=drive_link"
   }
 ];
