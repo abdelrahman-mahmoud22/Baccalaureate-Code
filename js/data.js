@@ -47,7 +47,7 @@ window.BACCALAUREATE_FILES = [
     unit: "حل الكويزات",
     type: "quizzes",
     // ⚠️ الرابط ده نفس رابط "تسميعات أولى ثانوي" - راجعه وحط رابط فولدر الكويزات الصح
-    url: "https://drive.google.com/drive/folders/1ekzVfd070l92cZ7owEVmpl2TbpFvQc2X?usp=drive_link"
+    url: "https://drive.google.com/drive/folders/1ekzVfd070l92cZ7owEVmpl2TbpFvQc2X?usp=sharing"
   },
   {
     id: 5,
